@@ -11,7 +11,10 @@
      "ai": ["Claude Code", "Gemini"], "url": "https://my-classifier-tau.vercel.app", "img": "img/W2.png"},
     {"week": 3, "title": "교환학생 파견명단 정리기 — 빈 폴더에서", "line": "파견 명단 엑셀을 끌어다 놓으면 내 처방대로 정리본과 바꾼 기록이 나옵니다. 파일은 브라우저를 떠나지 않습니다",
      "judgment": "진단표의 모든 줄에 처방을 적고, 모르는 값 34줄은 고치지 않고 표시했다. 정답과 대조하니 200줄 중 160줄이 같았고, 놓친 6줄은 진단에서 빠진 것이 아니라 «무역학과»를 그대로 둔 내 판단과, 중복에서 «앞줄»을 남기게 한 처방 문구에서 나왔다",
-     "ai": ["Claude Code"], "url": "https://my-cleaner-wine.vercel.app/", "img": "img/W3.png"}
+     "ai": ["Claude Code"], "url": "https://my-cleaner-wine.vercel.app/", "img": "img/W3.png"},
+    {"week": 5, "title": "내 지표 사전", "line": "지표마다 정의서 한 장을 두고, 카드 · 대시보드 · 계보가 정의서대로만 계산해 보여 줍니다. 파견 확정률 하나를 담았습니다",
+     "judgment": "파견 확정률의 분모를 교내선발 통과자로 정했다. 지원자 전체를 분모로 하면 선발에서 탈락해 파견 자격이 없던 지원까지 섞여서 버렸다",
+     "ai": ["Claude Code"], "url": "https://my-metrics-opal.vercel.app/", "img": "img/W5.png"}
   ],
   "proposal": null
 }

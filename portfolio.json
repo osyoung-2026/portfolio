@@ -14,7 +14,10 @@
      "ai": ["Claude Code"], "url": "https://my-cleaner-wine.vercel.app/", "img": "img/W3.png"},
     {"week": 5, "title": "내 지표 사전", "line": "지표마다 정의서 한 장을 두고, 카드 · 대시보드 · 계보가 정의서대로만 계산해 보여 줍니다. 파견 확정률 하나를 담았습니다",
      "judgment": "파견 확정률의 분모를 교내선발 통과자로 정했다. 지원자 전체를 분모로 하면 선발에서 탈락해 파견 자격이 없던 지원까지 섞여서 버렸다",
-     "ai": ["Claude Code"], "url": "https://my-metrics-opal.vercel.app/", "img": "img/W5.png"}
+     "ai": ["Claude Code"], "url": "https://my-metrics-opal.vercel.app/", "img": "img/W5.png"},
+    {"week": 6, "title": "PPT 양식 명세서 추출기", "line": "회사 PPT 양식(.pptx)을 올리면 슬라이드 크기 · 테마 · 레이아웃과 장표 유형별 규칙을 마크다운 명세서로 뽑아, 다른 LLM이 같은 양식으로 장표를 만들 수 있게 해 주는 도구입니다. 판정 대시보드: https://my-analytics-exchange-site.vercel.app/",
+     "judgment": "명세서의 값은 모두 맞았지만 발표자 노트의 «언제 쓰나»가 빠져 있었다. 이게 없으면 다음 LLM이 장표 유형을 위치만 보고 짐작하게 되므로, 노트를 장표 유형별 규칙 안에 넣게 고쳤다.",
+     "ai": ["Claude Code", "Vercel"], "url": "https://ppt-spec-gold.vercel.app/", "img": "img/w6.png"}
   ],
   "proposal": null
 }

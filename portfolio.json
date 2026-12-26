@@ -12,7 +12,7 @@
     {"week": 3, "title": "교환학생 파견명단 정리기 — 빈 폴더에서", "line": "파견 명단 엑셀을 끌어다 놓으면 내 처방대로 정리본과 바꾼 기록이 나옵니다. 파일은 브라우저를 떠나지 않습니다",
      "judgment": "진단표의 모든 줄에 처방을 적고, 모르는 값 34줄은 고치지 않고 표시했다. 정답과 대조하니 200줄 중 160줄이 같았고, 놓친 6줄은 진단에서 빠진 것이 아니라 «무역학과»를 그대로 둔 내 판단과, 중복에서 «앞줄»을 남기게 한 처방 문구에서 나왔다",
      "ai": ["Claude Code"], "url": "https://my-cleaner-wine.vercel.app/", "img": "img/W3.png"},
-    {"week": 4, "title": "재문의 진단", "line": "수업용 통신사 가상 데이터로, 어떤 문의가 자주 다시 오는지 SQL로 세고 BigQuery에서 같은 값인지 확인한 분석입니다",
+    {"week": 4, "title": "SQL로 데이터에 묻기 — 재문의 진단", "line": "수업용 통신사 가상 데이터로, 어떤 문의가 자주 다시 오는지 SQL로 세고 BigQuery에서 같은 값인지 확인한 분석입니다",
      "judgment": "재문의 건수는 요금(2,053건)이, 비율은 해지(36.0%)가 1위였다. 한 숫자만 보면 다른 쪽 1위가 보이지 않아서 보고서에 둘을 같이 적기로 했다",
      "ai": ["Claude Code", "BigQuery"], "img": "img/W4.png"},
     {"week": 5, "title": "내 지표 사전", "line": "지표마다 정의서 한 장을 두고, 카드 · 대시보드 · 계보가 정의서대로만 계산해 보여 줍니다. 파견 확정률 하나를 담았습니다",
@@ -29,7 +29,7 @@
      "ai": ["Claude Code", "Vercel"], "url": "https://my-analytics-exchange-site.vercel.app/", "img": "img/w8.png"},
     {"week": 9, "title": "파견 준비 할 일 보드", "line": "회의록에서 할 일을 꺼내 담당자별 카드로 나누고, 앞의 일이 끝나면 다음 카드가 열립니다. 회의록은 지어낸 것입니다",
      "judgment": "회의록에 담당자나 기한이 없는 일은 AI가 채우지 않고 «정해야 함»으로 맨 위에 모으게 했다",
-     "ai": ["Claude Code", "Vercel"], "url": "https://dispatch-board-omega.vercel.app/"}
+     "ai": ["Claude Code", "Vercel"], "url": "https://dispatch-board-omega.vercel.app/", "img": "img/w9.png"}
   ],
   "proposal": null
 }
